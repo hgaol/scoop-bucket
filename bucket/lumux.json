@@ -1,0 +1,26 @@
+{
+    "version": "0.1.0",
+    "description": "Like tmux, with native Windows support — lightweight, tmux-config-compatible multiplexer",
+    "homepage": "https://github.com/hgaol/lumux",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hgaol/lumux/releases/download/v0.1.0/lumux-v0.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "145f93d2f56aefc7a8ff7fbb677e642c5becfe9fdc61d86f3c4a4d85a0da7cec"
+        }
+    },
+    "bin": "lumux.exe",
+    "checkver": {
+        "github": "https://github.com/hgaol/lumux"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hgaol/lumux/releases/download/v$version/lumux-v$version-x86_64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
